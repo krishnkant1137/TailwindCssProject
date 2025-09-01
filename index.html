@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trading Clone - Home</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body class="text-white">
+<!-- Right Side Fixed Sidebar -->
+<div class="fixed top-0 right-0 h-screen w-14 bg-black flex flex-col items-center justify-between py-6 z-50 mt-5">
+
+  <!-- Top Icons -->
+  <div class="flex flex-col items-center space-y-6">
+    <button class="hover:bg-gray-800 p-2 rounded-lg">
+      <i class="fa-solid fa-clipboard-list"></i>
+    </button>
+    <button class="hover:bg-gray-800 p-2 rounded-lg">
+<i class="fa-solid fa-clock"></i>
+    </button>
+    <button class="hover:bg-gray-800 p-2 rounded-lg">
+      <i class="fa-solid fa-message"></i>
+    </button>
+  </div>
+
+  <!-- Bottom Icons -->
+  <div class="flex flex-col items-center space-y-6">
+        <button class="hover:bg-gray-800 p-2 rounded-lg">
+      <i class="fa-brands fa-screenpal"></i>
+    </button>
+    <button class="hover:bg-gray-800 p-2 rounded-lg">
+<i class="fa-regular fa-calendar-days"></i>
+    </button>
+    <button class="hover:bg-gray-800 p-2 rounded-lg">
+      <i class="fa-brands fa-product-hunt"></i>
+    </button>
+  
+    <button class="hover:bg-gray-800 p-2 rounded-lg">
+        <i class="fa-solid fa-satellite-dish"></i>
+
+    <button class="hover:bg-gray-800 p-2 rounded-lg">
+          <i class="fa-solid fa-bell"></i>
+
+    </button>
+    <button class="hover:bg-gray-800 p-2 rounded-lg">
+      <i class="fa-regular fa-circle-question"></i>
+    </button>
+  </div>
+</div>
+
+  <!-- Hero Section with Navbar on top -->
+  <div class="h-screen bg-cover bg-center relative" style="background-image: url('./hero-bg.png.png');">
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-black bg-opacity-5 pointer-events-none"></div>
+
+    <!-- Navbar (absolute inside hero) -->
+    <header class="absolute top-0 left-0 right-0 px-6 py-4 flex items-center justify-between z-50">
+      <!-- Left: Logo -->
+      <div class="flex items-center space-x-3 ">
+<img src="https://www.ampfutures.com/hubfs/Trading%20Platform%20Logo/TradingView-Logo.png" 
+     alt="Logo" 
+     class="h-6 filter brightness-0 contrast-200 opacity-100">
+      </div>
+
+      <!-- Middle: Search + Menu -->
+      <div class="flex items-center space-x-8 ">
+        <!-- Search -->
+        <div class="relative">
+          <input type="text" placeholder="Search (Ctrl+K)" 
+            class="pl-10 pr-4 py-2 rounded-lg bg-gray-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 w-64">
+          <!-- <svg xmlns="http://www.w3.org/2000/svg" 
+            class="h-4 w-4 text-gray-400 absolute left-3 top-2.5" 
+            fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 10.5A6.5 6.5 0 104 10.5a6.5 6.5 0 0013 0z" />
+          </svg> -->
+        </div>
+
+        <!-- Nav Links -->
+        <nav class="hidden md:flex space-x-6 font-medium hover:cursor-pointer ">
+          <a href="#" class="hover:text-blue-400">Products</a>
+          <a href="#" class="hover:text-blue-400">Community</a>
+          <a href="#" class="hover:text-blue-400">Markets</a>
+          <a href="#" class="hover:text-blue-400">Brokers</a>
+          <a href="#" class="hover:text-blue-400">More</a>
+        </nav>
+      </div>
+
+      <!-- Right: Profile + Upgrade -->
+      <div class="flex items-center space-x-4">
+        <!-- Upgrade button -->
+        <a href="./form.html  " class="bg-gradient-to-r from-purple-500 to-blue-500 px-4 py-2 rounded-lg text-sm font-semibold hover:opacity-90">
+          Upgrade now <span class="ml-1 text-xs">30-day free trial</span>
+        </a>
+
+        <!-- Profile Icon -->
+        <div class="h-8 w-8 rounded-full bg-purple-600 flex items-center justify-center font-bold cursor-pointer">
+          K
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Content -->
+    <div class="relative flex flex-col items-center justify-center h-full text-center px-6 z-10">
+      <h1 class="text-5xl font-bold mb-4">Look first/ Then leap.</h1>
+      <p class="text-lg mb-6">The best trades require research, then commitment.</p>
+      <div class="space-x-4">
+        <a href="signup.html" class="px-6 py-3 text-black bg-white rounded-lg hover:bg-gray-200 shadow-lg">Try 30-day Free Trial</a>
+      </div>
+      <p class="pt-5">Go further than you've ever gone before</p>
+    </div>
+  </div>
+
+
+
+  <!-- Community Ideas Section -->
+<section class="bg-black text-white py-12 px-6 ">
+  <!-- Title -->
+  <div class="max-w-7xl mx-auto">
+    <h2 class="text-2xl font-bold mb-6">Community ideas<span class="text-gray-400"> ›</span></h2>
+
+    <!-- Tabs -->
+    <div class="flex space-x-6 mb-8 text-gray-400 font-medium">
+      <button class="text-white border-b-2 border-white pb-2">Editors' picks</button>
+      <button class="hover:text-white">For you</button>
+      <button class="hover:text-white">Following</button>
+      <button class="hover:text-white">Popular</button>
+    </div>
+
+    <!-- Cards Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 ">
+      
+      <!-- Card 1 -->
+      <div class="bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition cursor-pointer">
+        <img src="https://cdn.britannica.com/49/238049-050-A6EEAE18/candlestick-chart.jpg?w=690" alt="Card Image" class="w-full h-44 object-cover">
+        <div class="p-4">
+          <h3 class="font-semibold text-lg mb-2">Don’t Be the Exit Liquidity: The Truth About IPOs</h3>
+          <p class="text-sm text-gray-400 mb-3">Picture this: a company wants to go public. They don’t just toss shares like a garage sale...</p>
+          <p class="text-xs text-gray-500 mb-2">by liltwizard · 16 hours ago</p>
+          <div class="flex items-center space-x-4 text-gray-400 text-sm">
+            <span>💬 1</span>
+            <span>❤️ 3</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition cursor-pointer">
+        <img src="https://www.learnstockmarket.in/wp-content/uploads/2020/02/Bajaj-Finance-Candle-Stick-Chart.png" alt="Card Image" class="w-full h-44 object-cover">
+        <div class="p-4">
+          <h3 class="font-semibold text-lg mb-2">Bubble, No Bubble: Stocks Are Back</h3>
+          <p class="text-sm text-gray-400 mb-3">Stretched valuations, talks of froth, and market fatigue. That’s what investors were saying...</p>
+          <p class="text-xs text-gray-500 mb-2">by TradingView · 20 hours ago</p>
+          <div class="flex items-center space-x-4 text-gray-400 text-sm">
+            <span>💬 5</span>
+            <span>❤️ 92</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition cursor-pointer">
+        <img src="https://www.learnstockmarket.in/wp-content/uploads/2020/02/Bajaj-Finance-Candle-Stick-Chart.png" alt="Card Image" class="w-full h-44 object-cover">
+        <div class="p-4">
+          <h3 class="font-semibold text-lg mb-2">Amazon Chart Check</h3>
+          <p class="text-sm text-gray-400 mb-3">Amazon looks like it’s starting to slow down. Price is struggling under January high...</p>
+          <p class="text-xs text-gray-500 mb-2">by The_STA · Aug 22</p>
+          <div class="flex items-center space-x-4 text-gray-400 text-sm">
+            <span>💬 5</span>
+            <span>❤️ 67</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- Features Section -->
+  <section class="py-16 bg-gray-900 text-center">
+    <h2 class="text-3xl font-bold mb-10">Why Choose Us?</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto px-6">
+      
+      <div class="bg-gray-800 p-8 rounded-2xl shadow-lg hover:scale-105 transition">
+        <h3 class="text-xl font-semibold mb-3">📈 Real-Time Charts</h3>
+        <p>Get live market data and accurate charting tools at your fingertips.</p>
+      </div>
+
+      <div class="bg-gray-800 p-8 rounded-2xl shadow-lg hover:scale-105 transition">
+        <h3 class="text-xl font-semibold mb-3">⚡ Lightning Fast</h3>
+        <p>Experience blazing fast analysis with zero lag and modern UI.</p>
+      </div>
+
+      <div class="bg-gray-800 p-8 rounded-2xl shadow-lg hover:scale-105 transition">
+        <h3 class="text-xl font-semibold mb-3">🔒 Secure Platform</h3>
+        <p>Your data and trades are protected with enterprise-level security.</p>
+      </div>
+    </div>
+  </section>
+
+<!-- Footer -->
+<footer class="bg-black text-gray-400 py-12 relative">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-5 gap-8">
+
+    <!-- Left Section -->
+    <div class="space-y-6 col-span-1">
+      <!-- Logo -->
+      <div class="flex items-center space-x-2">
+        <img src="https://www.ampfutures.com/hubfs/Trading%20Platform%20Logo/TradingView-Logo.png" 
+             alt="Logo" class="h-8 filter brightness-0 invert">
+        <span class="text-white font-bold text-lg"> </span>
+      </div>
+      <p class="text-sm">Look first / Then leap.</p>
+
+      <!-- Social Icons -->
+      <div class="flex space-x-4 text-gray-400">
+        <a href="#" class="hover:text-white"><i class="fab fa-x-twitter"></i></a>
+        <a href="#" class="hover:text-white"><i class="fab fa-facebook"></i></a>
+        <a href="#" class="hover:text-white"><i class="fab fa-youtube"></i></a>
+        <a href="#" class="hover:text-white"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="hover:text-white"><i class="fab fa-linkedin"></i></a>
+      </div>
+
+      <!-- Language -->
+      <div class="flex items-center space-x-2 cursor-pointer">
+        <span>🌐</span>
+        <span>English</span>
+      </div>
+
+      <!-- Legal -->
+      <p class="text-xs leading-relaxed">
+        Select market data provided by <a href="#" class="text-blue-400">ICE Data services</a>.<br>
+        Reference data © 2025 FactSet Research Systems Inc.<br>
+        © 2025 TradingView, Inc.
+      </p>
+    </div>
+
+    <!-- Footer Links -->
+    <div class="col-span-4 grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8 text-sm">
+
+      <div>
+        <h3 class="text-white font-semibold mb-3">MORE THAN A PRODUCT</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-white">Supercharts</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-white font-semibold mb-3">SCREENERS</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-white">Stocks</a></li>
+          <li><a href="#" class="hover:text-white">ETFs</a></li>
+          <li><a href="#" class="hover:text-white">Bonds</a></li>
+          <li><a href="#" class="hover:text-white">Crypto coins</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-white font-semibold mb-3">TOOLS & SUBSCRIPTIONS</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-white">Features</a></li>
+          <li><a href="#" class="hover:text-white">Pricing</a></li>
+          <li><a href="#" class="hover:text-white">Market data</a></li>
+                   <li><a href="#" class="hover:text-white">Features</a></li>
+          <li><a href="#" class="hover:text-white">Pricing</a></li>
+          <li><a href="#" class="hover:text-white">Market data</a></li>
+                   <li><a href="#" class="hover:text-white">Features</a></li>
+          <li><a href="#" class="hover:text-white">Pricing</a></li>
+          <li><a href="#" class="hover:text-white">Market data</a></li>
+                   <li><a href="#" class="hover:text-white">Features</a></li>
+          <li><a href="#" class="hover:text-white">Pricing</a></li>
+          <li><a href="#" class="hover:text-white">Market data</a></li>
+                   <li><a href="#" class="hover:text-white">Features</a></li>
+          <li><a href="#" class="hover:text-white">Pricing</a></li>
+          <li><a href="#" class="hover:text-white">Market data</a></li>
+                   <li><a href="#" class="hover:text-white">Features</a></li>
+          <li><a href="#" class="hover:text-white">Pricing</a></li>
+          <li><a href="#" class="hover:text-white">Market data</a></li>
+          
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-white font-semibold mb-3">COMMUNITY</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-white">Social network</a></li>
+          <li><a href="#" class="hover:text-white">Wall of Love</a></li>
+          <li><a href="#" class="hover:text-white">Refer a friend</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-white font-semibold mb-3">IDEAS</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-white">Trading</a></li>
+          <li><a href="#" class="hover:text-white">Education</a></li>
+          <li><a href="#" class="hover:text-white">Editors' picks</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-white font-semibold mb-3">BUSINESS SOLUTIONS</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-white">Widgets</a></li>
+          <li><a href="#" class="hover:text-white">Charting libraries</a></li>
+          <li><a href="#" class="hover:text-white">Trading Platform</a></li>
+        </ul>
+      </div>
+    </div>
+    <!-- Bottom Right Image -->
+<img src="./footerImg.png" 
+     alt="Brand Image"
+     class="absolute bottom-4 right-4 w-[550px] h-auto opacity-100 hover:opacity-100 transition">
+
+
+  </div>
+
+
+</footer>
+
+
+</body>
+</html>
